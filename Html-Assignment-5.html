@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <style>
+        table,
+        th,
+        tr,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <caption>ElectroMart – Product Price List</caption>
+        <!-- thead -->
+        <thead>
+            <tr>
+                <th colspan="4">ElectroMart Products</th>
+            </tr>
+            <!-- Table Header -->
+            <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Stock</th>
+            </tr>
+        </thead>
+        <!-- Tbody -->
+        <tbody>
+            <!-- Product 1 -->
+            <tr>
+                <td>HP Laptop</td>
+                <td>Laptop</td>
+                <td>$850</td>
+                <td>12</td>
+            </tr>
+            <!-- Product 2 -->
+            <tr>
+                <td>iPhone 15</td>
+                <td rowspan="2">Mobile Phones</td>
+                <td>$999</td>
+                <td>10</td>
+            </tr>
+
+            <!-- Product 3 -->
+            <tr>
+                <td>Samsung Galaxy S24</td>
+                <td>$850</td>
+                <td>15</td>
+            </tr>
+
+            <!-- Product 4 -->
+            <tr>
+                <td>Sony Headphones</td>
+                <td>Accessories</td>
+                <td>$120</td>
+                <td>25</td>
+            </tr>
+        </tbody>
+        <!-- tfoot -->
+        <tfoot>
+            <tr>
+                <td colspan="4" style="text-align: center; font-weight: bold;">Total Products: 4</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>
